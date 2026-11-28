@@ -101,7 +101,6 @@ El script `07_campo_2.sh` verifica las tres copias (Inventario, Pedidos y Postma
 | `06_campo_3.sh` | Renumera `cantidad` a 3 solo en Pedidos. |
 | `07_campo_2.sh` | Restaura el campo 2 y verifica las tres copias. |
 | `guardar_captura.sh N` | Mueve la captura más reciente del Escritorio con el nombre de la figura N. |
-| `insertar_capturas.py` | Reemplaza los 11 marcadores del Word por las capturas reales. |
 | `verificar_todo.sh` | Batería completa automática (después de las capturas). |
 | `99_detener.sh` | Detiene los contenedores. |
 

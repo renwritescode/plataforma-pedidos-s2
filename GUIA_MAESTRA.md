@@ -26,7 +26,6 @@ cd "/Users/ren/Downloads/PUCE_Entregables/Arquitectura y Servicios Distribuidos/
 ./scripts/07_campo_2.sh
 
 ./scripts/verificar_todo.sh
-python3 scripts/insertar_capturas.py
 ```
 
 El detalle de qué petición abrir y qué debe responder cada figura está en las secciones siguientes.
@@ -331,7 +330,7 @@ Si alguna comprobación falla, no maquilles la captura: corrige el servicio y re
 
 ---
 
-## 10. Insertar las capturas en el Word
+## 10. Revisar las capturas en el Word
 
 Las imágenes quedan en:
 
@@ -339,33 +338,17 @@ Las imágenes quedan en:
 _material_apoyo/capturas_evidencia/
 ```
 
-Abre el informe (está en la carpeta padre):
+El informe final ya está generado con las 11 capturas integradas en la sección 5, con el mismo formato de figuras del informe anterior: imagen centrada, pie en cursiva y numeración consecutiva. No hay Anexo A ni marcadores que completar.
+
+Abre el archivo final, revisa que cada figura se vea completa y exporta el PDF:
 
 ```text
-../RenéHerrera-Trabajo-Autónomo-Reservar-por-gRPC.docx
+../RenéHerrera-Trabajo-Autónomo-Reservar-por-gRPC-FINAL.docx
 ```
-
-El documento no traía recuadros de figura. Al final del documento se añadió el **Anexo A. Evidencias de ejecución** con los 11 espacios y sus pies de figura.
-
-Cuando ya tengas las 11 capturas guardadas, **no las pegues una por una**: ejecuta
-
-```bash
-python3 scripts/insertar_capturas.py
-```
-
-El script comprueba que estén los 11 archivos, reemplaza cada marcador gris por su captura real, ajusta el tamaño sin deformarla y genera:
-
-```text
-RenéHerrera-Trabajo-Autónomo-Reservar-por-gRPC-FINAL.docx
-```
-
-Abre ese archivo final, revisa que cada figura se vea completa y exporta el PDF. El informe original con placeholders se conserva por si necesitas repetir el proceso.
-
-Si prefieres hacerlo a mano, cada marcador se puede reemplazar con clic derecho → **Change Picture** → **From File**.
 
 | Figura | Archivo | Pie de figura sugerido |
 |---|---|---|
-| 1 | `Figura_01_reservar_cantidad_0_INVALID_ARGUMENT.png` | Reservar con cantidad 0: INVALID_ARGUMENT (400 lógico). |
+| 1 | `Figura_01_reservar_cantidad_0_INVALID_ARGUMENT.png` | Reservar con cantidad 0: INVALID_ARGUMENT (código 3). |
 | 2 | `Figura_02_reservar_TABLET-10_NOT_FOUND.png` | Reservar TABLET-10: NOT_FOUND. |
 | 3 | `Figura_03_reservar_999_FAILED_PRECONDITION.png` | Reservar 999 sobre HERRERA-USB: FAILED_PRECONDITION. |
 | 4 | `Figura_04_reservar_30_MOUSE-USB_OK_restante_10.png` | Reservar 30 sobre MOUSE-USB: quedan 10. |
@@ -377,7 +360,7 @@ Si prefieres hacerlo a mano, cada marcador se puede reemplazar con clic derecho 
 | 10 | `Figura_10_post_campo_renumerado_400.png` | Campo `cantidad` renumerado: 400 INVALID_ARGUMENT. |
 | 11 | `Figura_11_get_stock_25_sin_descuento.png` | Stock intacto en 25 tras el rechazo. |
 
-Si decides mover las figuras dentro de la sección 5, conserva el mismo orden y los mismos pies.
+Si rehaces alguna captura, conserva el mismo orden, el mismo pie y el tamaño de 6,0 pulgadas.
 
 ---
 
