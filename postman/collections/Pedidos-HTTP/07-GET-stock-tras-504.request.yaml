@@ -1,0 +1,7 @@
+$kind: http-request
+description: |
+  Ejecuta 3 o 4 segundos despues del 504.
+  Esperado: disponible = 10. Demuestra que Inventario si desconto aunque Pedidos no recibiera respuesta.
+url: "{{inventario_url}}/stock/HERRERA-USB"
+method: GET
+order: 7000

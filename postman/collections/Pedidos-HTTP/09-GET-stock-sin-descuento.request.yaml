@@ -1,0 +1,7 @@
+$kind: http-request
+description: |
+  Despues del 400 por campo renumerado. Esperado: disponible = 25, sin descuento.
+  Al terminar: ./scripts/07_campo_2.sh
+url: "{{inventario_url}}/stock/HERRERA-USB"
+method: GET
+order: 9000

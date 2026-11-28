@@ -1,0 +1,20 @@
+$kind: grpc-request
+description: |
+  Caso 4. 30 unidades sobre MOUSE-USB, que arranca con 40.
+  Esperado: OK, reservado = true, restante = 10.
+url: "{{grpc_url}}"
+methodPath: inventario.Inventario.Reservar
+message:
+  content: |-
+    {
+      "sku": "MOUSE-USB",
+      "cantidad": 30
+    }
+metadata: []
+settings:
+  secureConnection: false
+  includeDefaultFields: true
+schema:
+  source: file
+  location: inventario.proto
+order: 4000

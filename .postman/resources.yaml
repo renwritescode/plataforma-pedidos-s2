@@ -1,0 +1,8 @@
+# Manifiesto de Postman Local View.
+# El id vacío indica que la colección vive solo en disco, sin workspace en la nube.
+workspace:
+  id: ""
+
+cloudResources: {}
+
+# Todos los recursos dentro de postman/ se registran automáticamente.

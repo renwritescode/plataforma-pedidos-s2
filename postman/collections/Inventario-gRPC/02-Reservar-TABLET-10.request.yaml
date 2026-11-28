@@ -1,0 +1,20 @@
+$kind: grpc-request
+description: |
+  Caso 2. SKU inexistente TABLET-10.
+  Esperado: NOT_FOUND (codigo gRPC 5).
+url: "{{grpc_url}}"
+methodPath: inventario.Inventario.Reservar
+message:
+  content: |-
+    {
+      "sku": "TABLET-10",
+      "cantidad": 1
+    }
+metadata: []
+settings:
+  secureConnection: false
+  includeDefaultFields: true
+schema:
+  source: file
+  location: inventario.proto
+order: 2000

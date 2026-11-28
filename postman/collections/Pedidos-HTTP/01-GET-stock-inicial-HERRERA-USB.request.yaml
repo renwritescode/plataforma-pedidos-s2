@@ -1,0 +1,7 @@
+$kind: http-request
+description: |
+  Estado de partida. HERRERA-USB debe tener 25 unidades.
+  Si no las tiene, ejecuta ./scripts/02_reset.sh antes de empezar.
+url: "{{inventario_url}}/stock/HERRERA-USB"
+method: GET
+order: 1000

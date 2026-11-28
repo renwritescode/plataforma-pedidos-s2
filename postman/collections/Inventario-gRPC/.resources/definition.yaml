@@ -1,0 +1,5 @@
+$kind: collection
+description: >
+  Invocaciones directas a Reservar en el servicio Inventario.
+  Cubre los cuatro casos exigidos: cantidad 0 (INVALID_ARGUMENT),
+  TABLET-10 (NOT_FOUND), 999 (FAILED_PRECONDITION) y 30 sobre MOUSE-USB (OK).

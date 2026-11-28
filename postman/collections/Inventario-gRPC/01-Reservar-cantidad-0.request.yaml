@@ -1,0 +1,20 @@
+$kind: grpc-request
+description: |
+  Caso 1. cantidad = 0.
+  Esperado: INVALID_ARGUMENT (codigo gRPC 3). No debe leerse ni descontarse stock.
+url: "{{grpc_url}}"
+methodPath: inventario.Inventario.Reservar
+message:
+  content: |-
+    {
+      "sku": "HERRERA-USB",
+      "cantidad": 0
+    }
+metadata: []
+settings:
+  secureConnection: false
+  includeDefaultFields: true
+schema:
+  source: file
+  location: inventario.proto
+order: 1000

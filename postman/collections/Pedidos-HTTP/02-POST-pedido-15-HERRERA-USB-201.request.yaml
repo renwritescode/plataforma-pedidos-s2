@@ -1,0 +1,15 @@
+$kind: http-request
+description: |
+  Primera reserva de 15 por Pedidos (HTTP 3000). Esperado: 201 y restante = 10.
+url: "{{base_url}}/pedidos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "sku": "HERRERA-USB",
+      "cantidad": 15
+    }
+order: 2000

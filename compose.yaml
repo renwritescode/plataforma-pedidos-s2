@@ -3,8 +3,9 @@ services:
     build: ./inventario
     ports:
       - "3001:3001"
+      - "50051:50051"
     environment:
-      RETARDO_MS: "0"
+      RETARDO_MS: "${RETARDO_MS:-0}"
     healthcheck:
       test: ["CMD", "wget", "-qO-", "http://localhost:3001/health"]
       interval: 10s
@@ -15,8 +16,13 @@ services:
     build: ./pedidos
     ports:
       - "3000:3000"
+    volumes:
+      # Permite el experimento de renumerar cantidad sin reconstruir la imagen.
+      - ./pedidos/inventario.proto:/app/inventario.proto:ro
     environment:
-      INVENTARIO_URL: "http://inventario:3001"
+      INVENTARIO_GRPC: "inventario:50051"
+      GRPC_DEADLINE_MS: "2000"
+      GRPC_CONNECT_TIMEOUT_MS: "300"
       # Si se omiten, pool.ts usa os.availableParallelism() y el doble para la cola.
       # MAX_TRABAJADORES: "8"
       # MAX_COLA: "16"

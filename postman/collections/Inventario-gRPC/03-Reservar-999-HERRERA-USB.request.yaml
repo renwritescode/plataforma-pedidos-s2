@@ -1,0 +1,20 @@
+$kind: grpc-request
+description: |
+  Caso 3. 999 unidades sobre HERRERA-USB, que tiene 25.
+  Esperado: FAILED_PRECONDITION (codigo gRPC 9).
+url: "{{grpc_url}}"
+methodPath: inventario.Inventario.Reservar
+message:
+  content: |-
+    {
+      "sku": "HERRERA-USB",
+      "cantidad": 999
+    }
+metadata: []
+settings:
+  secureConnection: false
+  includeDefaultFields: true
+schema:
+  source: file
+  location: inventario.proto
+order: 3000

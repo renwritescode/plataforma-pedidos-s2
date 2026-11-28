@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package inventario;
+
+// Servicio que posee el stock. Pedidos ya no decide por su cuenta:
+// consulta o reserva, pero la escritura y la validacion viven aqui.
+service Inventario {
+  rpc ConsultarStock (SolicitudStock) returns (Stock);
+  rpc Reservar (SolicitudReserva) returns (Reserva);
+}
+
+message SolicitudStock {
+  string sku = 1;
+}
+
+message Stock {
+  string sku = 1;
+  int32 disponible = 2;
+}
+
+// Contrato nuevo de la practica.
+// La identidad de los campos en el cable son los numeros 1 y 2.
+message SolicitudReserva {
+  string sku = 1;
+  int32 cantidad = 2;
+}
+
+message Reserva {
+  string sku = 1;
+  bool reservado = 2;
+  int32 restante = 3;
+}

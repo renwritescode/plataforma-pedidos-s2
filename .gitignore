@@ -3,3 +3,4 @@ dist/
 .env
 evidencias_medicion/
 .DS_Store
+evidencias/

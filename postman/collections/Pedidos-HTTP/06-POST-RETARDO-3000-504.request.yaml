@@ -1,0 +1,16 @@
+$kind: http-request
+description: |
+  Ejecuta antes: ./scripts/05_caso_504.sh (RETARDO_MS=3000 y stock 25).
+  Esperado: 504 DEADLINE_EXCEEDED despues de ~2 s.
+url: "{{base_url}}/pedidos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "sku": "HERRERA-USB",
+      "cantidad": 15
+    }
+order: 6000

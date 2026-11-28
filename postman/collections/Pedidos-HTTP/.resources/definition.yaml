@@ -1,0 +1,4 @@
+$kind: collection
+description: >
+  Flujo HTTP de Pedidos. Cada pedido delega en Reservar por gRPC.
+  Cubre 201, 409, 503, 504, GET de stock y el experimento de renumerar cantidad.

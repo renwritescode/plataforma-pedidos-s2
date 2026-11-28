@@ -1,0 +1,12 @@
+name: Reservar gRPC - Local
+values:
+  - key: base_url
+    value: http://localhost:3000
+    enabled: true
+  - key: inventario_url
+    value: http://localhost:3001
+    enabled: true
+  - key: grpc_url
+    value: localhost:50051
+    enabled: true
+color: null

@@ -1,0 +1,16 @@
+$kind: http-request
+description: |
+  Ejecuta antes: ./scripts/04_caso_503.sh (detiene Inventario).
+  Esperado: 503 UNAVAILABLE. Luego restaura con ./scripts/02_reset.sh.
+url: "{{base_url}}/pedidos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "sku": "HERRERA-USB",
+      "cantidad": 15
+    }
+order: 5000
