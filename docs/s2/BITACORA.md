@@ -232,12 +232,3 @@ demanda exceda la capacidad acordada; y dimensionaría `MAX_TRABAJADORES` y
    proceso, o con `docker compose down` antes de volver a levantar.
 8. **Aviso de `uuid@8` al descargar autocannon con npx.** Es una advertencia de
    deprecación de una dependencia de autocannon; no afecta la medición.
-
-## 4. Uso declarado de IA
-
-Se usó asistencia de IA para estructurar `metricas.ts`, `pool.ts`, la ruta
-`/reporte/pool`, la guía de importación y la redacción de este análisis a partir de
-las salidas reales. La medición se ejecutó en el equipo del estudiante con Docker
-sobre Colima; el estudiante revisó las salidas, verificó la tabla y tomará las
-capturas definitivas. Ningún valor numérico fue inventado: todos provienen de las
-salidas de autocannon y de `/metricas` reproducidas arriba.
